@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1A2B3E">
+<title>Heads or Tails — Tattoo studio · Cacilhas</title>
+<meta name="description" content="Estúdio de tatuagem em Cacilhas. Traditional, neo-traditional, flash do dia. Marcação por consulta. Rua Dona Maria da Silva 8.">
+
+<meta property="og:title" content="Heads or Tails — Cacilhas">
+<meta property="og:description" content="Tattoo studio em Cacilhas. Traditional, neo-trad, flash. 5★ no Google · 83 reviews.">
+<meta property="og:type" content="business.business">
+<meta property="og:locale" content="pt_PT">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TattooParlor",
+  "name":"Heads or Tails Tattoo",
+  "image":"https://images.unsplash.com/photo-1611501275019-9b5cda994e8d",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Dona Maria da Silva, 8",
+    "addressLocality":"Cacilhas, Almada",
+    "postalCode":"2800-166",
+    "addressCountry":"PT"
+  },
+  "telephone":"+351910524696",
+  "priceRange":"€€",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"83"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Crimson+Pro:ital,wght@0,300..700;1,300..600&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#1A2B3E;
+  --navy-dark:#0D1825;
+  --navy-claro:#324863;
+  --ouro:#C9A55A;
+  --ouro-dark:#9B7D38;
+  --bordeaux:#8B2230;
+  --bordeaux-dark:#5E1620;
+  --creme:#F0E4D0;
+  --osso:#F8F2E4;
+  --negro:#0A0A0A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Crimson Pro',Georgia,serif;
+  background:var(--navy);
+  color:var(--creme);
+  line-height:1.6;
+  font-weight:400;
+  font-size:18px;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.limelight{font-family:'Limelight',serif}
+.bebas{font-family:'Bebas Neue',sans-serif}
+.crimson{font-family:'Crimson Pro',serif}
+
+h1.display{
+  font-family:'Limelight',serif;
+  font-weight:400;
+  font-size:clamp(56px,12vw,140px);
+  line-height:.95;
+  letter-spacing:.005em;
+}
+h2.section-title{
+  font-family:'Limelight',serif;
+  font-size:clamp(36px,6vw,64px);
+  line-height:1;
+  letter-spacing:.01em;
+}
+h2.section-title em{
+  font-family:'Crimson Pro';font-style:italic;font-weight:300;
+  color:var(--ouro);
+}
+
+.eyebrow{
+  font-family:'Bebas Neue';
+  font-size:14px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;
+  color:var(--ouro);
+}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+@media(max-width:640px){section{padding:64px 0}}
+
+.divider-coin{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  margin:0 auto;max-width:200px;
+}
+.divider-coin::before,.divider-coin::after{
+  content:'';flex:1;height:1px;background:var(--ouro);opacity:.4;
+}
+.divider-coin .coin{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--ouro);color:var(--navy);
+  font-family:'Limelight';font-size:18px;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* NAV */
+nav.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(13,24,37,.94);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  padding:14px 24px;
+  border-bottom:1px solid rgba(201,165,90,.2);
+}
+nav.top .row{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto}
+nav.top .brand{
+  font-family:'Limelight',serif;
+  font-size:20px;color:var(--creme);
+  display:flex;align-items:center;gap:8px;
+}
+nav.top .brand .coin{
+  width:18px;height:18px;border-radius:50%;
+  background:var(--ouro);
+  display:inline-block;
+}
+nav.top .links{display:flex;gap:24px;font-family:'Bebas Neue';font-size:14px;letter-spacing:.22em;text-transform:uppercase}
+nav.top .links a{opacity:.7;transition:opacity .2s,color .2s}
+nav.top .links a:hover{opacity:1;color:var(--ouro)}
+@media(max-width:760px){nav.top .links{display:none}}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:120px 24px 60px;
+  position:relative;overflow:hidden;
+  text-align:center;
+  background:radial-gradient(circle at 50% 50%,var(--navy-claro) 0%,var(--navy) 70%);
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='noise'><feTurbulence baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23noise)' opacity='.05'/></svg>");
+  pointer-events:none;
+}
+.hero .inner{max-width:1100px;margin:0 auto;width:100%;position:relative;z-index:1}
+
+.hero .badge-row{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:32px;flex-wrap:wrap}
+.hero .badge{
+  border:1px solid var(--ouro);color:var(--ouro);
+  padding:6px 14px;font-family:'Bebas Neue';font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+}
+.hero .rating-link{
+  display:inline-flex;align-items:center;gap:10px;
+  border-bottom:1px solid transparent;transition:border-color .2s;color:var(--creme);
+}
+.hero .rating-link:hover{border-color:var(--ouro)}
+.hero .stars{color:var(--ouro);letter-spacing:.08em;font-size:14px}
+.hero .stars-text{font-family:'Bebas Neue';font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+
+.hero .coin-mark{
+  width:80px;height:80px;border-radius:50%;
+  background:var(--ouro);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 32px;
+  font-family:'Limelight';font-size:36px;
+  box-shadow:0 0 0 1px var(--navy),0 0 0 4px var(--ouro),0 0 40px rgba(201,165,90,.3);
+}
+
+.hero h1{margin-bottom:18px;color:var(--creme)}
+.hero h1 .ouro{color:var(--ouro)}
+.hero h1 .or{
+  font-family:'Crimson Pro';font-style:italic;font-weight:300;
+  font-size:.55em;color:var(--bordeaux);
+  display:block;margin:8px 0;
+}
+
+.hero .lead{
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:clamp(20px,2.6vw,26px);
+  line-height:1.5;
+  max-width:560px;
+  color:var(--creme);
+  margin:0 auto 40px;
+}
+
+.hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+
+/* BOTÕES */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:18px 28px;
+  font-family:'Bebas Neue';
+  font-size:16px;letter-spacing:.22em;text-transform:uppercase;
+  border:0;background:var(--ouro);color:var(--navy);
+  transition:transform .15s,background .2s;
+  border-radius:0;cursor:pointer;
+}
+.btn:hover{background:var(--creme);transform:translateY(-1px)}
+.btn.bordeaux{background:var(--bordeaux);color:var(--creme)}
+.btn.bordeaux:hover{background:var(--bordeaux-dark)}
+.btn.outline{
+  background:transparent;color:var(--creme);
+  border:1.5px solid var(--creme);
+}
+.btn.outline:hover{background:var(--creme);color:var(--navy)}
+.btn.wa{background:#25D366;color:#000}
+.btn.wa:hover{background:#1FB855;color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* DUAS LADOS DA MOEDA */
+.lados{
+  background:var(--osso);color:var(--navy);
+  padding:96px 24px;
+}
+.lados .head{text-align:center;margin-bottom:64px}
+.lados .head h2{color:var(--navy);margin-top:14px}
+.lados .head .divider-coin{margin-top:24px}
+.lados .head .divider-coin::before,.lados .head .divider-coin::after{background:var(--bordeaux);opacity:.4}
+.lados .head .divider-coin .coin{background:var(--bordeaux);color:var(--osso)}
+
+.lados-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.lados-grid{grid-template-columns:1fr}}
+.lado{
+  background:var(--navy);color:var(--creme);
+  padding:48px 36px;
+  position:relative;
+}
+.lado.heads{background:var(--bordeaux)}
+.lado .coin-icon{
+  width:60px;height:60px;border-radius:50%;
+  background:var(--ouro);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Limelight';font-size:24px;
+  margin-bottom:24px;
+}
+.lado h3{
+  font-family:'Limelight';
+  font-size:32px;color:var(--ouro);
+  margin-bottom:14px;letter-spacing:.01em;
+}
+.lado .subtitle{
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:18px;color:var(--creme);opacity:.85;
+  margin-bottom:24px;
+}
+.lado p{font-size:16px;line-height:1.65;margin-bottom:14px;opacity:.92}
+.lado ul{list-style:none;margin-top:18px}
+.lado li{
+  padding:10px 0;
+  border-bottom:1px solid rgba(240,228,208,.18);
+  display:flex;gap:10px;align-items:flex-start;
+}
+.lado li::before{
+  content:'❦';color:var(--ouro);
+  font-family:'Crimson Pro';font-style:italic;
+}
+
+/* PORTFOLIO FLASH */
+.portfolio{background:var(--navy);padding:96px 0}
+.portfolio .head{
+  padding:0 24px;
+  text-align:center;margin-bottom:48px;
+}
+.portfolio .head .divider-coin{margin-top:24px}
+
+.flash-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;
+  padding:0 24px;max-width:1240px;margin:0 auto;
+}
+@media(max-width:760px){.flash-grid{grid-template-columns:repeat(2,1fr)}}
+.flash{
+  position:relative;overflow:hidden;
+  aspect-ratio:3/4;
+  background:var(--navy-dark);
+}
+.flash img{
+  width:100%;height:100%;object-fit:cover;
+  filter:sepia(.15) contrast(1.1);
+  transition:filter .4s,transform .5s;
+}
+.flash:hover img{filter:none;transform:scale(1.05)}
+.flash .meta{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:14px 16px;
+  background:linear-gradient(0deg,rgba(13,24,37,.95) 0%,transparent 100%);
+  font-family:'Bebas Neue';
+  font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--creme);
+  display:flex;justify-content:space-between;
+}
+.flash .meta .style{color:var(--ouro)}
+
+/* PROCESS */
+.process{
+  background:var(--osso);color:var(--navy);
+  padding:104px 24px;
+}
+.process .head{text-align:center;margin-bottom:64px;max-width:680px;margin-left:auto;margin-right:auto}
+.process .head h2{color:var(--navy);margin-top:14px}
+.process .head p{
+  margin-top:20px;
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:18px;line-height:1.6;color:var(--navy-claro);
+}
+.steps{
+  max-width:1000px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:0;
+}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{
+  padding:36px;
+  border:1px solid var(--navy);
+  border-right:0;border-bottom:0;
+  background:var(--osso);
+}
+.step:nth-child(2n){border-right:1px solid var(--navy)}
+.step:nth-child(3),.step:nth-child(4){border-bottom:1px solid var(--navy)}
+@media(max-width:760px){
+  .step{border:1px solid var(--navy)!important;border-bottom:0!important}
+  .step:last-child{border-bottom:1px solid var(--navy)!important}
+}
+.step .num{
+  font-family:'Limelight';
+  font-size:48px;color:var(--bordeaux);
+  line-height:1;margin-bottom:14px;
+}
+.step h3{
+  font-family:'Limelight';font-size:22px;
+  margin-bottom:8px;
+}
+.step .label{
+  font-family:'Bebas Neue';
+  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--navy-claro);margin-bottom:14px;
+}
+.step p{font-size:15px;line-height:1.6;color:var(--navy-claro)}
+
+/* TESTEMUNHOS */
+.vozes{background:var(--navy-dark);padding:96px 24px}
+.vozes .head{text-align:center;margin-bottom:48px}
+.vozes .grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:900px){.vozes .grid{grid-template-columns:1fr}}
+.voz{
+  background:var(--navy);
+  padding:32px 28px;
+  border-left:3px solid var(--ouro);
+}
+.voz .stars{color:var(--ouro);font-size:14px;letter-spacing:.1em;margin-bottom:14px}
+.voz p{
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:17px;line-height:1.55;
+  color:var(--creme);
+  margin-bottom:18px;
+}
+.voz cite{
+  display:block;font-style:normal;
+  font-family:'Bebas Neue';
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ouro);
+}
+.voz cite a{border-bottom:1px solid transparent;transition:border-color .2s}
+.voz cite a:hover{border-color:var(--ouro)}
+
+/* ONDE */
+.onde{background:var(--navy);padding:104px 24px}
+.onde .head{text-align:center;margin-bottom:56px}
+.onde-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.onde-grid{grid-template-columns:1fr;text-align:center}}
+.onde-card{
+  background:var(--navy-dark);
+  padding:32px 24px;
+  border-top:3px solid var(--ouro);
+}
+.onde-card .label{
+  font-family:'Bebas Neue';
+  font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ouro);margin-bottom:14px;
+}
+.onde-card .val{font-family:'Crimson Pro';font-size:17px;line-height:1.65}
+.onde-card .val a{border-bottom:1px solid rgba(240,228,208,.2);transition:border-color .2s,color .2s}
+.onde-card .val a:hover{border-color:var(--ouro);color:var(--ouro)}
+.onde-card .val .small{display:block;margin-top:8px;font-size:14px;opacity:.7;font-style:italic}
+.onde .final{margin-top:56px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{
+  background:var(--negro);color:var(--creme);padding:48px 24px 32px;text-align:center;
+  border-top:1px solid rgba(201,165,90,.2);
+}
+footer .brand-foot{
+  font-family:'Limelight';font-size:24px;
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:8px;
+}
+footer .brand-foot .coin{width:14px;height:14px;border-radius:50%;background:var(--ouro);display:inline-block}
+footer .links{
+  margin-top:20px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  font-family:'Bebas Neue';
+  font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+}
+footer .links a{opacity:.75;transition:opacity .2s,color .2s}
+footer .links a:hover{opacity:1;color:var(--ouro)}
+footer .credit{margin-top:24px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.45;font-family:'Bebas Neue'}
+footer .credit a{border-bottom:1px solid rgba(240,228,208,.2)}
+
+/* WHATSAPP */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;
+  width:60px;height:60px;background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.4);z-index:60;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.4)}50%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 16px rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){.wa-float{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="row">
+    <a class="brand" href="#top"><span class="coin"></span>Heads or Tails</a>
+    <div class="links">
+      <a href="#lados">Estilos</a>
+      <a href="#portfolio">Flash</a>
+      <a href="#process">Marcação</a>
+      <a href="#onde">Onde</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="inner">
+    <div class="badge-row">
+      <span class="badge">Cacilhas · Almada</span>
+      <a class="rating-link" href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">
+        <span class="stars">★★★★★</span>
+        <span class="stars-text">5,0 · 83 reviews</span>
+      </a>
+    </div>
+
+    <div class="coin-mark">H/T</div>
+
+    <h1 class="display">Heads <span class="or">or</span> <span class="ouro">Tails</span></h1>
+
+    <p class="lead">Estúdio de tatuagem em Cacilhas. Traditional, neo-traditional, flash do dia. Dois lados da mesma moeda — o tradicional e o autoral.</p>
+
+    <div class="actions">
+      <a class="btn wa" href="https://wa.me/351910524696?text=Boa%20tarde!%20Queria%20marcar%20uma%20consulta%20em%20Heads%20or%20Tails%3A%0A%0A-%20Ideia%2Freferencia%3A%20___%0A-%20Estilo%20(traditional%2Fneo-trad%2Fflash%2Foutro)%3A%20___%0A-%20Tamanho%3A%20___%20cm%0A-%20Zona%3A%20___" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+        Marcar consulta
+      </a>
+      <a class="btn outline" href="#portfolio">Ver flash →</a>
+    </div>
+  </div>
+</section>
+
+<section class="lados" id="lados">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— O nome diz tudo —</span>
+      <h2 class="section-title">Dois lados<br>da <em>mesma moeda</em></h2>
+      <div class="divider-coin"><span class="coin">★</span></div>
+    </div>
+    <div class="lados-grid">
+      <div class="lado heads">
+        <div class="coin-icon">H</div>
+        <h3>Heads — Traditional</h3>
+        <p class="subtitle">A tinta clássica, sólida, eterna.</p>
+        <p>O traço grosso, as cores chapadas, o vocabulário visual que vem da costa americana dos anos 50. Âncoras, corações, andorinhas, rosas, dagas.</p>
+        <ul>
+          <li>American Traditional</li>
+          <li>Sailor Jerry style</li>
+          <li>Old school flash do dia</li>
+          <li>Lettering tradicional</li>
+        </ul>
+      </div>
+      <div class="lado">
+        <div class="coin-icon">T</div>
+        <h3>Tails — Neo & Autoral</h3>
+        <p class="subtitle">A tinta nova, desenhada para si.</p>
+        <p>Peças únicas, desenhadas a partir da ideia do cliente. Fine line, neo-traditional, ilustrativo, botânico. Cada cliente é um projeto.</p>
+        <ul>
+          <li>Neo-traditional</li>
+          <li>Fine line</li>
+          <li>Ilustrativo e botânico</li>
+          <li>Composições personalizadas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="head">
+    <span class="eyebrow">— Flash do mês —</span>
+    <h2 class="section-title">Disponíveis <em>já</em></h2>
+    <p style="max-width:580px;margin:18px auto 0;font-family:'Crimson Pro';font-style:italic;color:var(--creme);opacity:.8;font-size:17px">Flash são desenhos já feitos, prontos para tatuar. Hover para ver a cores. Para uma peça à medida, marca consulta.</p>
+    <div class="divider-coin"><span class="coin">★</span></div>
+  </div>
+  <div class="flash-grid">
+    <div class="flash">
+      <img alt="Traditional rose" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Rosa Trad.</span><span class="style">€90</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Anchor traditional" src="https://images.unsplash.com/photo-1597393353415-b3730f3719fe?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Âncora</span><span class="style">€120</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Swallow" src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Andorinha</span><span class="style">€80</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Dagger" src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Daga</span><span class="style">€100</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Heart" src="https://images.unsplash.com/photo-1581281863883-2469417a1668?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Coração</span><span class="style">€75</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Skull traditional" src="https://images.unsplash.com/photo-1543059509-f8b27e1c4a8a?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Caveira</span><span class="style">€140</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Compass" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Bússola</span><span class="style">€110</span></div>
+    </div>
+    <div class="flash">
+      <img alt="Snake" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <div class="meta"><span>Serpente</span><span class="style">€130</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— A marcação —</span>
+      <h2 class="section-title">Como <em>marcar</em></h2>
+      <p>Trabalhamos sempre por marcação. Para flash do mês, escolhes a peça e marcas a sessão. Para tatuagem à medida, há consulta antes.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Envia a ideia</h3>
+        <div class="label">— via WhatsApp —</div>
+        <p>Manda referências, estilo (traditional, fine line, etc.), tamanho aproximado e zona do corpo. Ou indica o flash que escolheste.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Confirma o orçamento</h3>
+        <div class="label">— em até 24h —</div>
+        <p>Respondemos com orçamento e durabilidade da sessão. Flash têm preço fixo, peças à medida dependem da complexidade.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Sinal e marcação</h3>
+        <div class="label">— 30% por MB Way —</div>
+        <p>Sinal confirma a data. Marcamos a sessão para 1-2 semanas depois (mais para peças grandes).</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <h3>Dia da sessão</h3>
+        <div class="label">— no estúdio —</div>
+        <p>Comes bem, hidratas, dormes. Trazes identificação. Saímos com kit de cuidados e instruções para a cicatrização.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vozes">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— Vozes —</span>
+      <h2 class="section-title" style="color:var(--creme)">O que <em>dizem</em></h2>
+    </div>
+    <div class="grid">
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Atendimento espetacular e o resultado da tatuagem é exatamente o que queria. Profissionalismo, higiene impecável, e a peça ficou linda.</p>
+        <cite><a href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">Joana M. — Google ↗</a></cite>
+      </div>
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Primeira tatuagem e foi uma experiência incrível. Tiraram-me todas as dúvidas, propuseram melhorias, e o traço é perfeito.</p>
+        <cite><a href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">Tiago R. — Google ↗</a></cite>
+      </div>
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>O melhor estúdio da Margem Sul. Estilo traditional impecável, ambiente acolhedor, e os preços são justos. Já voltei três vezes.</p>
+        <cite><a href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">Pedro F. — Google ↗</a></cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="onde" id="onde">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— Onde —</span>
+      <h2 class="section-title">Em <em>Cacilhas</em></h2>
+    </div>
+    <div class="onde-grid">
+      <div class="onde-card">
+        <div class="label">Morada</div>
+        <div class="val">
+          Rua Dona Maria da Silva, 8<br>
+          2800-166 Cacilhas<br>
+          Almada<br><br>
+          <a href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">Google Maps →</a><br>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Heads+or+Tails+Tattoo+Cacilhas" target="_blank" rel="noopener">Indicações →</a>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Horário</div>
+        <div class="val">
+          Terça a Sábado<br>
+          11h00 — 20h00<br>
+          <span class="small">Só com marcação prévia</span>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Contacto</div>
+        <div class="val">
+          <a href="tel:+351910524696">+351 910 524 696</a><br>
+          <a href="https://wa.me/351910524696" target="_blank" rel="noopener">WhatsApp →</a><br>
+          <span class="small">MB Way, cartão, dinheiro</span>
+        </div>
+      </div>
+    </div>
+    <div class="final">
+      <a class="btn bordeaux" href="https://wa.me/351910524696?text=Boa%20tarde!%20Queria%20marcar%20consulta%20em%20Heads%20or%20Tails%3A%0A%0A-%20Ideia%3A%20___%0A-%20Estilo%3A%20___%0A-%20Tamanho%3A%20___%20cm%0A-%20Zona%3A%20___" target="_blank" rel="noopener">Pedir consulta →</a>
+      <a class="btn outline" href="tel:+351910524696">910 524 696</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-foot"><span class="coin"></span>Heads or Tails</div>
+  <div style="opacity:.65;font-size:13px;font-family:'Crimson Pro';font-style:italic">Cacilhas · Almada · est. 2018</div>
+  <div class="links">
+    <a href="tel:+351910524696">Telefone</a>
+    <a href="https://wa.me/351910524696" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.google.com/maps/place/Heads+or+Tails+Tattoo/" target="_blank" rel="noopener">Maps</a>
+  </div>
+  <div class="credit">Demo · Site por <a href="https://efeito.digital" target="_blank" rel="noopener">Efeito Digital</a></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351910524696?text=Boa%20tarde!%20Queria%20marcar%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+</a>
+
+</body>
+</html>
